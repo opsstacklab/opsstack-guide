@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpsStack Guide — automation and CRM costs, checked first-hand</title>
+<meta name="description" content="Independent price and plan-limit comparisons of the automation and CRM tools small agencies run — Make, Zapier, n8n, HubSpot — prices read first-hand.">
+<link rel="canonical" href="https://whdgus1021-png.github.io/opsstack-guide/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OpsStack Guide — automation and CRM costs, checked first-hand">
+<meta property="og:description" content="Plan limits and prices we checked ourselves, for teams that bill by the hour.">
+<meta property="og:url" content="https://whdgus1021-png.github.io/opsstack-guide/">
+<meta property="og:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://whdgus1021-png.github.io/opsstack-guide/assets/og-default.png">
+<meta property="article:modified_time" content="2026-12-20">
+<link rel="stylesheet" href="styles.css?v=20261219a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2314181d'/><text x='50' y='70' font-size='58' font-family='Georgia,serif' fill='%23fbf9f4' text-anchor='middle'>O</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://whdgus1021-png.github.io/opsstack-guide/#org",
+      "name": "OpsStack Guide",
+      "url": "https://whdgus1021-png.github.io/opsstack-guide/",
+      "description": "Independent publication comparing automation and CRM software for small agencies and operations teams."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://whdgus1021-png.github.io/opsstack-guide/#site",
+      "url": "https://whdgus1021-png.github.io/opsstack-guide/",
+      "name": "OpsStack Guide",
+      "publisher": { "@id": "https://whdgus1021-png.github.io/opsstack-guide/#org" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://whdgus1021-png.github.io/opsstack-guide/#page",
+      "url": "https://whdgus1021-png.github.io/opsstack-guide/",
+      "name": "OpsStack Guide — automation and CRM costs, checked first-hand",
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-12-20",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://whdgus1021-png.github.io/opsstack-guide/#site" }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does OpsStack Guide check on a pricing page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every price comes from the vendor's own pricing page or documentation, opened on the date printed at the top of the article. Where a vendor shows two prices we record both, the annual and the monthly rate, then convert them into cost per 1,000 operations, per seat or per client — and write down the limits that stop real work: active workflows, polling intervals, execution time caps, seats and contact counts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do Make, Zapier and n8n charge differently?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zapier bills per task and charges 3 to 5 tasks for some premium actions. Make bills operations and limits its free tier to two active workflows with a 15-minute minimum interval. n8n bills per execution, and a €12 server can replace the €50 Cloud plan for a team that accepts the upkeep. The same six-step workflow is priced on all three engines in our main comparison."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do affiliate links change which tool ranks first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Affiliate links are disclosed on every page and never change the order: if a tool we earn nothing from fits better, it goes first and the article says why. Prices and limits are copied from the vendor's public page, not from a partner dashboard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How often are the prices on this site re-checked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every article prints the date its prices were read, plan prices are re-checked once a quarter, and a vendor repackaging triggers a check straight away. Corrections are dated inside the article and can be reported on the public GitHub repository."
+      }
+    }
+  ]
+}
+</script>
+<script data-goatcounter="https://opsstackguide.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">OpsStack<span>Guide</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#calculators">Calculators</a>
+      <a href="#tools">Tools</a>
+      <a href="#method">How we check</a>
+      <a href="#subscribe">Subscribe</a>
+      <a href="about.html">About</a>
+      <a href="affiliate-disclosure.html">Disclosure</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Independent software notes · for 3–50 person agencies</p>
+      <h1>The automation stack a small agency actually runs, priced honestly.</h1>
+      <p class="lede">Vendor pages quote a starting price and hide the wall behind it. We open the pricing table ourselves, write down the limits that stop real work — executions, concurrency, seats, execution time caps — and do the arithmetic for a team that bills by the hour.</p>
+      <div class="hero-actions">
+        <a class="btn" href="make-vs-zapier-vs-n8n.html">Start with the big one: Make vs Zapier vs n8n</a>
+        <a class="btn ghost" href="#reviews">All reviews</a>
+      </div>
+      <p class="disclosure">Some links on this site are affiliate links. If you buy through one, we may earn a commission at no extra cost to you. Rankings are never sold — see the <a href="affiliate-disclosure.html">full disclosure</a>.</p>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow">Reviews &amp; guides</p>
+      <h2>What does OpsStack Guide publish, with prices checked November–December 2026?</h2>
+      <div class="cards">
+
+        <a class="card" href="make-vs-zapier-vs-n8n.html">
+          <span class="kicker">Comparison</span>
+          <h3>Make vs Zapier vs n8n for a small agency</h3>
+          <p>Three automation engines, three different ways to charge you: credits, tasks, executions. Unit-cost maths at 2,000 and 10,000 runs, plus the limits that actually bite — 15-minute polling, 2-scenario caps, 5-minute execution ceilings.</p>
+          <span class="meta">11 min read · Prices checked 22 Nov 2026</span>
+        </a>
+
+        <a class="card" href="zapier-alternatives-task-limits.html">
+          <span class="kicker">Alternatives</span>
+          <h3>Zapier alternatives when you keep hitting task limits</h3>
+          <p>If your Zaps paused in the middle of a client deliverable, the fix is not always a bigger Zapier plan. What a 2,000-task month really costs on four routes, and which one keeps "unlimited users" on the cheap plan.</p>
+          <span class="meta">9 min read</span>
+        </a>
+
+        <a class="card" href="n8n-self-host-vs-cloud.html">
+          <span class="kicker">Cost breakdown</span>
+          <h3>n8n self-hosted vs n8n Cloud for a 5-person team</h3>
+          <p>The €50 plan against a €12 server, with the hours nobody costs in. A break-even table, the licensing line you must not cross, and the one plan limit that decides it for most agencies.</p>
+          <span class="meta">10 min read</span>
+        </a>
+
+        <a class="card" href="hubspot-starter-vs-free-crm.html">
+          <span class="kicker">Comparison</span>
+          <h3>HubSpot Starter vs the free CRM — for agencies under 10</h3>
+          <p>The free tier stops at 2 users, which is the whole story for a 5-person studio. What 10 seats cost at list price versus the current promotion, and when $17/month beats both.</p>
+          <span class="meta">8 min read</span>
+        </a>
+
+        <a class="card" href="client-reporting-automation.html">
+          <span class="kicker">Guide</span>
+          <h3>Automate the monthly client report: Sheets + Looker Studio + Make</h3>
+          <p>A build you can copy in an afternoon, the free-tier trap that makes dashboards show last week's numbers, and what it costs to run for 8 clients instead of 1.</p>
+          <span class="meta">12 min read</span>
+        </a>
+
+        <a class="card" href="monday-vs-clickup-client-tracking.html">
+          <span class="kicker">Comparison</span>
+          <h3>monday.com vs ClickUp for client project tracking</h3>
+          <p>A three-seat minimum on one side, none on the other, and client guests billed four to a seat until Pro. The bill for 5- and 10-person agencies, with the guest allowances and automation caps both vendors actually enforce.</p>
+          <span class="meta">8 min read · Prices checked 24 Nov 2026</span>
+        </a>
+
+        <a class="card" href="best-crm-automation-stack-under-100.html">
+          <span class="kicker">Pricing guide</span>
+          <h3>The CRM and automation stack under $100 a month</h3>
+          <p>HubSpot Starter plus Make is $44 for five people; add real project boards and n8n and it is $83.87. Three builds priced line by line, and the line that breaks $100: the CRM's list price, not automation volume.</p>
+          <span class="meta">9 min read · Prices checked 26 Nov 2026</span>
+        </a>
+
+        <a class="card" href="make-alternatives-client-sub-accounts.html">
+          <span class="kicker">Alternatives</span>
+          <h3>Make alternatives when clients need their own sub-account</h3>
+          <p>Make sells organisations, not sub-accounts, and Core and Pro give you one team for every client's connections. What systeme.io, GoHighLevel, n8n and Zapier separate — and the per-client bill at eight clients.</p>
+          <span class="meta">10 min read · Prices checked 28 Nov 2026</span>
+        </a>
+
+        <a class="card" href="zapier-pricing-explained.html">
+          <span class="kicker">Pricing breakdown</span>
+          <h3>Zapier pricing explained: what a task really costs</h3>
+          <p>Seventeen task tiers from $19.99 for 750 tasks to $3,389 for two million, with the cost per 1,000 tasks at each. What an AI step bills (1, 3 or 5), the three rates that quietly multiply, and a five-person studio's actual monthly task count.</p>
+          <span class="meta">8 min read · Prices checked 1 Dec 2026</span>
+        </a>
+
+        <a class="card" href="hubspot-alternatives-recurring-pricing.html">
+          <span class="kicker">Alternatives</span>
+          <h3>HubSpot alternatives: what an agency pays, and who pays you back</h3>
+          <p>Pipedrive, Zoho CRM, GoHighLevel and systeme.io against HubSpot Starter at five seats — plus the affiliate terms behind each, because 60% for life and 20% for a year are not the same deal.</p>
+          <span class="meta">9 min read · Prices checked 3 Dec 2026</span>
+        </a>
+
+        <a class="card" href="systeme-io-vs-kajabi-pricing.html">
+          <span class="kicker">Comparison</span>
+          <h3>systeme.io vs Kajabi: what a five-person agency pays</h3>
+          <p>Kajabi's cheapest plan is $143 a month on annual billing for 2,500 contacts; systeme.io covers 5,000 for $14.17. Cost per 1,000 contacts on both, the bill for eight client accounts when only one of them sells sub-accounts, and the 5% fee plans that flip at $940 of sales.</p>
+          <span class="meta">9 min read · Prices checked 8 Dec 2026</span>
+        </a>
+
+        <a class="card" href="skool-vs-circle-vs-whop-fees.html">
+          <span class="kicker">Comparison</span>
+          <h3>Skool vs Circle vs Whop: which takes the smallest cut?</h3>
+          <p>Skool's $9 plan beats its own $99 plan only until you collect about $1,268 a month; Circle's $89 plan overtakes Skool Pro at about $778. The bill at 40 and 200 members on all three, and the revenue level where each one becomes the cheapest.</p>
+          <span class="meta">9 min read · Prices checked 15 Dec 2026</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="calculators">
+    <div class="wrap">
+      <p class="eyebrow">Free calculators · no sign-up</p>
+      <h2>How do you run the numbers before you buy the plan?</h2>
+      <p class="lede" style="max-width:680px">Each one applies the vendors' own counting rules — credits, tasks, executions — to numbers you enter. Nothing is sent anywhere, nothing asks for an email, and every price is dated with the day we read it off the pricing page.</p>
+      <div class="cards tool-cards">
+
+        <a class="card" href="automation-cost-calculator.html">
+          <span class="kicker">Pricing · Make, Zapier, n8n</span>
+          <h3>What your automation costs a month</h3>
+          <p>Your runs a month, steps per run and how many client organisations you need — priced on each platform's own unit, with the plan it would actually put you on and the ceiling that stops a cheap one working.</p>
+          <span class="meta">Annual billing · prices checked 2 Dec 2026</span>
+        </a>
+
+        <a class="card" href="automation-roi-calculator.html">
+          <span class="kicker">Payback · agency operations</span>
+          <h3>What automating the repetitive work is worth</h3>
+          <p>Hours lost to reporting, onboarding, invoicing and data entry, with the share of each that automation really absorbs. Keeps freed time separate from billable cash, then gives the month the build pays for itself.</p>
+          <span class="meta">Your hourly value, your coverage</span>
+        </a>
+
+        <a class="card" href="n8n-tco-calculator.html">
+          <span class="kicker">Hosting · n8n</span>
+          <h3>Self-hosted n8n against n8n Cloud, with the hours in</h3>
+          <p>Server, backups, setup and the upkeep nobody invoices, turned into the number that decides it: how many minutes of maintenance a month self-hosting can afford before Cloud is cheaper.</p>
+          <span class="meta">Server prices checked 2 Dec 2026</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tools">
+    <div class="wrap">
+      <p class="eyebrow">Our own tool · sold by us</p>
+      <h2>How do you run the arithmetic on your own stack?</h2>
+      <p class="lede" style="max-width:660px">Every article here ends with a unit cost rather than a sticker price. This is that model as a spreadsheet you can fill with your own numbers: what the manual process costs, what the build costs across seven phases, what the running month costs with the oversight nobody budgets for, and the month it pays back.</p>
+      <div class="cards">
+
+        <a class="card" href="https://whop.com/whdgus1021-png-github-io/automation-roi-calculator-pack/">
+          <span class="kicker">$49 · one business, single user</span>
+          <h3>Automation ROI &amp; Ops Cost Calculator Pack</h3>
+          <p>Ten sheets and 394 live formulas, plus a 13-page decision guide: net monthly benefit, payback month, 12-month return, ROI and break-even adoption, with a sensitivity grid across 40–100% adoption and a 12-question checklist with five stop signals.</p>
+          <span class="meta">Excel 2016+, Microsoft 365 or Google Sheets · no macro · buy on Whop or Gumroad</span>
+        </a>
+
+        <a class="card" href="https://whop.com/whdgus1021-png-github-io/automation-roi-team-pack/">
+          <span class="kicker">$99 · unlimited internal users</span>
+          <h3>Automation ROI &amp; Ops Cost Team Pack</h3>
+          <p>The same workbook and guide, plus five pre-modelled automations (invoice intake, reporting, lead follow-up, support triage, onboarding), a one-page business case template, and a licence for unlimited internal users at one business.</p>
+          <span class="meta">One business, unlimited internal users, not for resale · buy on Whop or Gumroad</span>
+        </a>
+
+        <a class="card" href="https://microsoftedge.microsoft.com/addons/detail/jgmfhjfmmcipaddpobefghkopkilaoen">
+          <span class="kicker">Free · Edge and Firefox add-on</span>
+          <h3>PyoHanjang — web table to Excel, merges intact</h3>
+          <p>One click turns a web table into Excel, CSV or Markdown with merged cells and column spans kept. Made for the daily "copy it into a sheet" job that a plain paste ruins; the Pro licence adds bulk export and saved column maps for $9.</p>
+          <span class="meta">Microsoft Edge 1.0.0 · Firefox 1.0.0 · free, Pro optional on Gumroad</span>
+        </a>
+
+        <a class="card" href="https://whdgus1021-png.github.io/geocheck-ci/">
+          <span class="kicker">Also from OpsStack Lab · free · MIT</span>
+          <h3>geocheck-ci — AI search readiness checked on every deploy</h3>
+          <p>23 checks over robots.txt for 8 citation crawlers, llms.txt, JSON-LD, canonical and server-rendered content, scored out of 100 and gated in GitHub Actions. The CLI is free and MIT licensed; Pro ($19/month) adds baselines and competitor gap tables.</p>
+          <span class="meta">Python 3.9+, no dependencies · GitHub Marketplace · free CLI, paid Pro optional</span>
+        </a>
+
+        <a class="card" href="https://whdgus1021-png.github.io/geo-check/">
+          <span class="kicker">Also from OpsStack Lab · free · browser</span>
+          <h3>GEO Check — can an answer engine read your page?</h3>
+          <p>The same signals scored in one browser tab with no account: crawler permission matrix, llms.txt structure, parsed JSON-LD, a competitor head-to-head and copy-ready fix files built from your own page. A free browser add-on covers the tab you are on.</p>
+          <span class="meta">No install, no sign-up · GEOCheck Inspector free on Edge and Firefox · GEO Fix Kit $29 optional</span>
+        </a>
+
+      </div>
+      <p style="margin-top:1.75rem;max-width:660px"><strong>Prefer Gumroad?</strong> Both packs are sold there too, with the same files: the <a href="https://whdgus7.gumroad.com/l/automation-roi-calculator">$49 single pack</a> and the <a href="https://whdgus7.gumroad.com/l/automation-roi-team-pack">$99 Team Pack</a>. The PyoHanjang Pro licence (bulk export, saved column maps) is <a href="https://whdgus7.gumroad.com/l/pyohanjang-pro">$9 on Gumroad</a>; the add-on itself is free, from the <a href="https://microsoftedge.microsoft.com/addons/detail/jgmfhjfmmcipaddpobefghkopkilaoen">Edge Add-ons store</a> or the <a href="https://addons.mozilla.org/addon/%ED%91%9C%ED%95%9C%EC%9E%A5-%EC%9B%B9-%ED%91%9C%EB%A5%BC-%EC%97%91%EC%85%80%EB%A1%9C/">Firefox Add-ons store</a>.</p>
+      <p class="disclosure">These are our own products or free tools from the same studio (OpsStack Lab), sold through Whop, Gumroad and the add-on stores. They are not affiliate links and nobody pays us for a place in any table; buying one changes nothing about which tools we recommend.</p>
+    </div>
+  </section>
+
+  <section class="section" id="method">
+    <div class="wrap prose">
+      <p class="eyebrow">Method</p>
+      <h2>How were these numbers checked?</h2>
+      <p>Every price and limit on this site comes from the vendor's own pricing page or product documentation, opened on the date printed at the top of each article. Where a vendor shows two prices, we record both: the annual-billing rate and the monthly one, because "from $19.99" usually means "billed for a year, up front".</p>
+      <p>We then convert prices into a unit we can compare — cost per 1,000 operations, per seat, per client — because the sticker price is the least useful number on the page. The limits that decide whether a plan works are usually not the headline one: Make's free tier allows 1,000 operations but only two active workflows and a 15-minute minimum interval; n8n's €20 Starter plan caps a single execution at 5 minutes while the €50 Pro plan allows 40; HubSpot's free CRM includes two users, no matter how good the CRM is.</p>
+      <ul>
+        <li><strong>Promotions are labelled.</strong> HubSpot's Starter price is currently a new-customer discount against a $20 list price. We say so rather than quoting the discount as the price.</li>
+        <li><strong>Prices are re-checked quarterly</strong>, and immediately when a vendor announces a repackaging — the kind that quietly turns a recurring commission into a one-off, or a per-operation plan into a credit plan.</li>
+        <li><strong>No ranking is for sale.</strong> Affiliate links never change order. If a tool we earn nothing from is the better fit, it goes first and the article says why.</li>
+        <li><strong>We name who a tool is wrong for.</strong> Every review has a section for the reader who should not buy it. If we cannot write one, we have not used the product enough to review it.</li>
+      </ul>
+      <p>Found a price that has moved? Open an issue on the <a href="https://github.com/whdgus1021-png/opsstack-guide/issues">public repository</a>; corrections are dated in the article.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <p class="eyebrow">Scope</p>
+      <h2>Who is this for — and who is it not for?</h2>
+      <p>This site is written for the person who owns operations at a studio of three to fifty people: the one who inherits "the automations", pays the software bill, and has to explain to a client why the weekly report arrived on Thursday. Typically that means an agency, a small SaaS, or a solo consultant with subcontractors.</p>
+      <p>It is not written for enterprise IT procurement. Nothing here covers SSO enforcement, SOC 2 evidence, or multi-region deployment, because the tools at this price point mostly do not offer them — and where they do (n8n Business at €667/month, Make Enterprise), the honest advice is usually to stay off them until a client contract requires it.</p>
+    </div>
+  </section>
+
+  <section class="section" id="questions">
+    <div class="wrap prose">
+      <p class="eyebrow">Questions</p>
+      <h2>What does OpsStack Guide check on a pricing page?</h2>
+      <p>Every price comes from the vendor's own pricing page or documentation, opened on the date printed at the top of the article. Where a vendor shows two prices we record both, the annual and the monthly rate, then convert them into cost per 1,000 operations, per seat or per client — and write down the limits that stop real work: active workflows, polling intervals, execution time caps, seats and contact counts.</p>
+      <h2>How do Make, Zapier and n8n charge differently?</h2>
+      <p>Zapier bills per task and charges 3 to 5 tasks for some premium actions. Make bills operations and limits its free tier to two active workflows with a 15-minute minimum interval. n8n bills per execution, and a €12 server can replace the €50 Cloud plan for a team that accepts the upkeep. The same six-step workflow is priced on all three engines in our main comparison.</p>
+      <h2>Do affiliate links change which tool ranks first?</h2>
+      <p>No. Affiliate links are disclosed on every page and never change the order: if a tool we earn nothing from fits better, it goes first and the article says why. Prices and limits are copied from the vendor's public page, not from a partner dashboard.</p>
+      <h2>How often are the prices on this site re-checked?</h2>
+      <p>Every article prints the date its prices were read, plan prices are re-checked once a quarter, and a vendor repackaging triggers a check straight away. Corrections are dated inside the article and can be reported on the public GitHub repository.</p>
+    </div>
+  </section>
+
+  <section class="subscribe" id="subscribe">
+    <div class="wrap">
+      <div class="subscribe-copy">
+        <p class="eyebrow">The OpsStack Dispatch</p>
+        <h2>Want one email when a price actually moves?</h2>
+        <p>New comparisons land here every few days, and every plan price on this site is re-checked once a quarter. The dispatch is that and nothing else: a short note when a piece is published or a vendor changes a limit — the number that moved, and what it costs a team of five.</p>
+        <p>No drip sequence, no daily nudges, no upsell funnel. One click unsubscribes.</p>
+      </div>
+      <div class="subscribe-form">
+        <script id="form-script-tag-26381607" src="https://whdgus1021.systeme.io/public/remote/page/473153063f3a59855b495f23e6f6d78383f70c5d.js"></script>
+        <p class="fine">Your address is stored with systeme.io, our email provider, and used for this list only. See the <a href="privacy.html">privacy page</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./">OpsStack<span>Guide</span></a>
+        <p style="max-width:340px;margin-top:12px">Independent comparisons of the automation and CRM tools small agencies run. Prices verified against vendor pages, dated in every article.</p>
+      </div>
+      <div>
+        <h2>Reviews</h2>
+        <ul>
+          <li><a href="make-vs-zapier-vs-n8n.html">Make vs Zapier vs n8n</a></li>
+          <li><a href="zapier-alternatives-task-limits.html">Zapier alternatives</a></li>
+          <li><a href="zapier-pricing-explained.html">Zapier pricing explained</a></li>
+          <li><a href="n8n-self-host-vs-cloud.html">n8n self-host vs cloud</a></li>
+          <li><a href="hubspot-starter-vs-free-crm.html">HubSpot Starter vs free</a></li>
+          <li><a href="client-reporting-automation.html">Client reporting guide</a></li>
+          <li><a href="monday-vs-clickup-client-tracking.html">monday.com vs ClickUp</a></li>
+          <li><a href="best-crm-automation-stack-under-100.html">CRM + automation under $100</a></li>
+          <li><a href="make-alternatives-client-sub-accounts.html">Make alternatives for client sub-accounts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Site</h2>
+        <ul>
+          <li><a href="automation-cost-calculator.html">Make vs Zapier vs n8n cost calculator</a></li>
+          <li><a href="automation-roi-calculator.html">Automation ROI calculator</a></li>
+          <li><a href="n8n-tco-calculator.html">n8n self-host vs Cloud TCO</a></li>
+          <li><a href="#tools">Our ROI calculator pack</a></li>
+          <li><a href="https://whdgus1021-png.github.io/geocheck-ci/">geocheck-ci — AI-search checks in CI</a></li>
+          <li><a href="https://whdgus1021-png.github.io/geo-check/">GEO Check — free page audit</a></li>
+          <li><a href="https://whdgus7.gumroad.com/l/pyohanjang-pro">PyoHanjang — table to Excel</a></li>
+          <li><a href="about.html">About &amp; editorial policy</a></li>
+          <li><a href="affiliate-disclosure.html">Affiliate disclosure</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://github.com/whdgus1021-png/opsstack-guide/issues">Report a price change</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 OpsStack Guide. Cookie-free page counts only; the email form is served by systeme.io - see the <a href="privacy.html">privacy page</a>. Prices in USD unless noted, checked 28 November 2026.</p>
+  </div>
+</footer>
+
+</body>
+</html>
