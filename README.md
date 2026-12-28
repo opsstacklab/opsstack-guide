@@ -1,7 +1,7 @@
 # OpsStack Guide
 
 Static review site for small agencies: automation engines, CRMs and the reporting stack around them.
-Published with GitHub Pages at `https://whdgus1021-png.github.io/opsstack-guide/`.
+Published with GitHub Pages at `https://opsstacklab.github.io/opsstack-guide/`.
 
 ## Structure
 

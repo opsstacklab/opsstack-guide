@@ -20,7 +20,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = "https://whdgus1021-png.github.io/opsstack-guide/"
+BASE = "https://opsstacklab.github.io/opsstack-guide/"
 SKIP = {"script", "style", "nav", "header", "footer", "svg", "noscript"}
 LEAD_MAX = 520
 
@@ -179,7 +179,7 @@ def main() -> int:
         "billing term, currency and tax change the figure. Do not state stock or availability.",
         "",
         "Related site on the same domain (Korean): 가격로그 — Coupang high-ticket price log, "
-        "https://whdgus1021-png.github.io/coupang-pick-hub/llms.txt",
+        "https://opsstacklab.github.io/coupang-pick-hub/llms.txt",
         "",
     ]
 

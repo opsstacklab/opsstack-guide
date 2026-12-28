@@ -2,19 +2,19 @@
 
 > OpsStack Guide is an independent publication that prices the automation and CRM tools small agencies run (Make, Zapier, n8n, HubSpot, Pipedrive, Zoho CRM, GoHighLevel, systeme.io, monday.com, ClickUp). Each page prints the date its prices were read from the vendor's own pricing page. The site sells no software: it records list prices and plan limits, and is funded by disclosed affiliate links.
 
-Canonical: https://whdgus1021-png.github.io/opsstack-guide/
-Agent summary: https://whdgus1021-png.github.io/opsstack-guide/llms.txt
-Sitemap: https://whdgus1021-png.github.io/opsstack-guide/sitemap.xml
+Canonical: https://opsstacklab.github.io/opsstack-guide/
+Agent summary: https://opsstacklab.github.io/opsstack-guide/llms.txt
+Sitemap: https://opsstacklab.github.io/opsstack-guide/sitemap.xml
 Generated: 2026-12-15
 
 How to cite: name the page and the check date printed on it — "OpsStack Guide, prices read <date>". Prices are vendor list prices at that date; billing term, currency and tax change the figure. Do not state stock or availability.
 
-Related site on the same domain (Korean): 가격로그 — Coupang high-ticket price log, https://whdgus1021-png.github.io/coupang-pick-hub/llms.txt
+Related site on the same domain (Korean): 가격로그 — Coupang high-ticket price log, https://opsstacklab.github.io/coupang-pick-hub/llms.txt
 
 ---
 
 ## OpsStack Guide — automation and CRM costs, checked first-hand
-URL: https://whdgus1021-png.github.io/opsstack-guide/
+URL: https://opsstacklab.github.io/opsstack-guide/
 Last checked: 2026-12-15
 Summary: Independent price and plan-limit comparisons of the automation and CRM tools small agencies run — Make, Zapier, n8n, HubSpot — prices read first-hand.
 Headline: The automation stack a small agency actually runs, priced honestly.
@@ -64,7 +64,7 @@ A: Every article prints the date its prices were read, plan prices are re-checke
 ---
 
 ## Skool vs Circle vs Whop: which takes the smallest cut?
-URL: https://whdgus1021-png.github.io/opsstack-guide/skool-vs-circle-vs-whop-fees.html
+URL: https://opsstacklab.github.io/opsstack-guide/skool-vs-circle-vs-whop-fees.html
 Last checked: 2026-12-15
 Summary: Skool takes 10% on its $9 plan and 2.9% on $99; Circle $89–$419 plus 1–2%; Whop 2.7% + 30¢. What 200 members at $49 costs on each, checked 15 Dec 2026.
 Headline: Skool vs Circle vs Whop: which takes the smallest cut?
@@ -120,7 +120,7 @@ A: Yes. Skool's pricing page lists a 10% transaction fee on the $9 Hobby plan an
 ---
 
 ## systeme.io vs Kajabi: what each costs a small agency
-URL: https://whdgus1021-png.github.io/opsstack-guide/systeme-io-vs-kajabi-pricing.html
+URL: https://opsstacklab.github.io/opsstack-guide/systeme-io-vs-kajabi-pricing.html
 Last checked: 2026-12-15
 Summary: systeme.io runs $0–$97 a month, Kajabi $143–$399. Plan limits, cost per 1,000 contacts and the bill for eight client accounts, read 8 December 2026.
 Headline: systeme.io vs Kajabi: what a five-person agency actually pays
@@ -170,7 +170,7 @@ A: Kajabi is deeper for course businesses: live cohort courses, multiple communi
 ---
 
 ## HubSpot alternatives with recurring affiliate pricing (2026)
-URL: https://whdgus1021-png.github.io/opsstack-guide/hubspot-alternatives-recurring-pricing.html
+URL: https://opsstacklab.github.io/opsstack-guide/hubspot-alternatives-recurring-pricing.html
 Last checked: 2026-12-03
 Summary: Pipedrive, Zoho CRM, GoHighLevel and systeme.io priced against HubSpot Starter on 3 Dec 2026, plus what each affiliate programme really pays and for how long.
 Headline: HubSpot alternatives: what a small agency pays, and who pays you for recommending it
@@ -220,7 +220,7 @@ A: Only partly. It has contact records, pipelines and unlimited sub-accounts on 
 ---
 
 ## Make vs Zapier vs n8n: a small-agency price comparison (2026)
-URL: https://whdgus1021-png.github.io/opsstack-guide/make-vs-zapier-vs-n8n.html
+URL: https://opsstacklab.github.io/opsstack-guide/make-vs-zapier-vs-n8n.html
 Last checked: 2026-12-08
 Summary: Make charges credits, Zapier tasks, n8n executions. The same 6-step workflow priced on all three, plus the plan limits that stop agency work.
 Headline: Make vs Zapier vs n8n for a small agency
@@ -267,7 +267,7 @@ A: Make allows unlimited users on every plan including Free, so a whole team can
 ---
 
 ## Zapier alternatives when you keep hitting task limits (2026)
-URL: https://whdgus1021-png.github.io/opsstack-guide/zapier-alternatives-task-limits.html
+URL: https://opsstacklab.github.io/opsstack-guide/zapier-alternatives-task-limits.html
 Last checked: 2026-12-08
 Summary: Your Zaps ran out of tasks mid-month. Four routes cheaper than growing the Zapier plan, what each charges for a 2,000-task month, and what will not migrate.
 Headline: Zapier alternatives when you keep hitting task limits
@@ -311,7 +311,7 @@ A: Not directly. Tables, Interfaces, Forms, Agents and MCP are Zapier platform f
 ---
 
 ## n8n self-hosted vs Cloud: a 5-person team's 2026 costs
-URL: https://whdgus1021-png.github.io/opsstack-guide/n8n-self-host-vs-cloud.html
+URL: https://opsstacklab.github.io/opsstack-guide/n8n-self-host-vs-cloud.html
 Last checked: 2026-12-08
 Summary: €50/month for n8n Cloud Pro or €5.49–12 for a server, plus the hours nobody costs in. Break-even table, the licence line, and the limit that decides it.
 Headline: n8n self-hosted vs n8n Cloud for a five-person team
@@ -352,7 +352,7 @@ A: Credentials stored in n8n are encrypted with the instance key. If that key is
 ---
 
 ## HubSpot Starter vs free CRM for agencies under 10 (2026)
-URL: https://whdgus1021-png.github.io/opsstack-guide/hubspot-starter-vs-free-crm.html
+URL: https://opsstacklab.github.io/opsstack-guide/hubspot-starter-vs-free-crm.html
 Last checked: 2026-11-22
 Summary: HubSpot's free CRM stops at two users, so seats decide it. What 2, 5 and 10 seats cost at list, at the $7 new-customer offer, and what Professional adds.
 Headline: HubSpot Starter vs the free CRM, for agencies under ten
@@ -390,7 +390,7 @@ A: Rarely below fifteen people or five figures of monthly retainer work. Sales H
 ---
 
 ## Automate the monthly client report: Sheets, Looker, Make (2026)
-URL: https://whdgus1021-png.github.io/opsstack-guide/client-reporting-automation.html
+URL: https://opsstacklab.github.io/opsstack-guide/client-reporting-automation.html
 Last checked: 2026-12-08
 Summary: A copyable build for agencies: one data sheet, one dashboard, one scheduled workflow. $9/month for eight clients, a day to set up, caching trap avoided.
 Headline: Automate the monthly client report
@@ -431,7 +431,7 @@ A: Looker Studio caches the data behind a report rather than reading the source 
 ---
 
 ## monday.com vs ClickUp for client project tracking (2026)
-URL: https://whdgus1021-png.github.io/opsstack-guide/monday-vs-clickup-client-tracking.html
+URL: https://opsstacklab.github.io/opsstack-guide/monday-vs-clickup-client-tracking.html
 Last checked: 2026-11-24
 Summary: Three seats minimum on monday.com, none on ClickUp, and client guests billed four to a seat. What 5- and 10-person agencies pay, checked 5 Dec 2026.
 Headline: monday.com vs ClickUp for tracking client projects
@@ -478,7 +478,7 @@ A: monday.com's multi-board dashboards start at Standard. ClickUp lists dashboar
 ---
 
 ## Best CRM and automation stack under $100 a month
-URL: https://whdgus1021-png.github.io/opsstack-guide/best-crm-automation-stack-under-100.html
+URL: https://opsstacklab.github.io/opsstack-guide/best-crm-automation-stack-under-100.html
 Last checked: 2026-11-26
 Summary: Three stacks for a five-person agency, every price re-read from the vendor pages on 26 November 2026: what fits inside $100 and the seat maths that breaks it.
 Headline: The best CRM and automation stack under $100 a month
@@ -522,7 +522,7 @@ A: Seats. The fifth paid ClickUp seat adds $18 and takes the balanced build to $
 ---
 
 ## Make alternatives for agencies with client sub-accounts
-URL: https://whdgus1021-png.github.io/opsstack-guide/make-alternatives-client-sub-accounts.html
+URL: https://opsstacklab.github.io/opsstack-guide/make-alternatives-client-sub-accounts.html
 Last checked: 2026-11-28
 Summary: Make has no client sub-accounts: one team on Core and Pro, separate billing only per organisation. What systeme.io, HighLevel, n8n and Zapier cost per client.
 Headline: Make alternatives for agencies that need client sub-accounts
@@ -572,7 +572,7 @@ A: Yes, and it is the cheapest isolation available: n8n's Community edition is f
 ---
 
 ## Zapier pricing explained: tasks, tiers and what you pay
-URL: https://whdgus1021-png.github.io/opsstack-guide/zapier-pricing-explained.html
+URL: https://opsstacklab.github.io/opsstack-guide/zapier-pricing-explained.html
 Last checked: 2026-12-01
 Summary: Every Zapier task tier from 750 to 2 million, read on 1 December 2026: cost per 1,000 tasks, the actions that bill 3 or 5, and who should not buy it.
 Headline: Zapier pricing explained: what a task really costs
@@ -619,7 +619,7 @@ A: Zaps keep running and the overflow is billed per task at a higher rate than t
 ---
 
 ## Make vs Zapier vs n8n cost calculator: your monthly bill
-URL: https://whdgus1021-png.github.io/opsstack-guide/automation-cost-calculator.html
+URL: https://opsstacklab.github.io/opsstack-guide/automation-cost-calculator.html
 Last checked: 2026-12-08
 Summary: Enter monthly runs and steps per run: this free calculator prices Make, Zapier and n8n Cloud on annual billing and names the plan each one needs.
 Headline: What Make, Zapier and n8n would charge you a month, at your volume
@@ -672,7 +672,7 @@ A: Only if the hours are genuinely free. The licence costs nothing and a 2 GB se
 ---
 
 ## Automation ROI calculator: hours freed and payback month
-URL: https://whdgus1021-png.github.io/opsstack-guide/automation-roi-calculator.html
+URL: https://opsstacklab.github.io/opsstack-guide/automation-roi-calculator.html
 Last checked: 2026-12-08
 Summary: Put the hours your agency loses to reports and data entry into this free calculator: freed time versus billable cash, and the month the build pays back.
 Headline: What your repetitive work costs, and when the automation pays for itself
@@ -722,7 +722,7 @@ A: Yes, as one monthly figure you enter. If you do not know it yet, price the pl
 ---
 
 ## n8n TCO calculator: self-host vs Cloud break-even
-URL: https://whdgus1021-png.github.io/opsstack-guide/n8n-tco-calculator.html
+URL: https://opsstacklab.github.io/opsstack-guide/n8n-tco-calculator.html
 Last checked: 2026-12-08
 Summary: Price self-hosted n8n against n8n Cloud: server, backups, setup and upkeep hours. The result is a break-even in maintenance minutes a month, not a slogan.
 Headline: n8n self-hosted vs Cloud, priced with the hours in it
@@ -775,7 +775,7 @@ A: When you need something Cloud does not sell at this price: custom nodes, bash
 ---
 
 ## About & editorial policy — OpsStack Guide
-URL: https://whdgus1021-png.github.io/opsstack-guide/about.html
+URL: https://opsstacklab.github.io/opsstack-guide/about.html
 Last checked: 2026-11-22
 Summary: Who publishes OpsStack Guide, how prices are checked, how the site is funded, and how corrections work.
 Headline: About OpsStack Guide
@@ -796,7 +796,7 @@ Through affiliate commissions. If you subscribe to a tool after following a link
 Prices move. If something on this site no longer matches the vendor's page, open an issue on the public repository with the page and what you see. Substantive corrections are applied to the article with the date, rather than silently edited out.
 
 ### Contact
-The repository's issue tracker is the contact channel: github.com/whdgus1021-png/opsstack-guide/issues. It is public, which keeps corrections visible and means we do not ask readers for personal details to reach us.
+The repository's issue tracker is the contact channel: github.com/opsstacklab/opsstack-guide/issues. It is public, which keeps corrections visible and means we do not ask readers for personal details to reach us.
 
 ### Disclaimer
 Nothing here is legal, tax or financial advice. Software pricing and licensing change without notice, and licence terms — especially the self-hosting terms of open-core products — must be read at the source before you depend on them commercially. We link to the primary documents wherever a claim depends on one.
@@ -804,7 +804,7 @@ Nothing here is legal, tax or financial advice. Software pricing and licensing c
 ---
 
 ## Affiliate disclosure — OpsStack Guide
-URL: https://whdgus1021-png.github.io/opsstack-guide/affiliate-disclosure.html
+URL: https://opsstacklab.github.io/opsstack-guide/affiliate-disclosure.html
 Last checked: 2026-11-22
 Summary: How OpsStack Guide earns money, which affiliate programmes it uses, and what that does and does not affect in our reviews.
 Headline: Affiliate disclosure
@@ -831,12 +831,12 @@ This disclosure follows the US Federal Trade Commission's guidance on endorsemen
 We do not buy traffic, run pop-ups that hide content behind an email address, or use tracking pixels. Our own pages set no cookies. Page views are counted with a cookie-free analytics script that stores no personal data, sets no cookie and needs no consent banner; it tells us how many people read a page and where they arrived from, nothing about who they are. The email signup form at the foot of a page is served by our email provider and is the only part of the site that asks for anything; the privacy page says wha
 
 ### Questions
-Ask in the public issue tracker: github.com/whdgus1021-png/opsstack-guide/issues.
+Ask in the public issue tracker: github.com/opsstacklab/opsstack-guide/issues.
 
 ---
 
 ## Privacy — OpsStack Guide
-URL: https://whdgus1021-png.github.io/opsstack-guide/privacy.html
+URL: https://opsstacklab.github.io/opsstack-guide/privacy.html
 Last checked: 2026-11-22
 Summary: What OpsStack Guide collects: the email address you give the list, systeme.io as the processor, cookie-free page counts and hosting logs.
 Headline: Privacy
@@ -868,7 +868,7 @@ The cookie-free page counter was added in November 2026. The email list and its 
 ---
 
 ## Contact — OpsStack Guide
-URL: https://whdgus1021-png.github.io/opsstack-guide/contact.html
+URL: https://opsstacklab.github.io/opsstack-guide/contact.html
 Last checked: 2026-12-07
 Summary: How to reach OpsStack Guide: price corrections through the public issue tracker, licence and download support for the ROI calculator pack and PyoHanjang Pro, and privacy requests.
 Headline: Contact OpsStack Guide
@@ -888,7 +888,7 @@ No phone support, no direct messages and no paid placement. We do not take payme
 ---
 
 ## 표한장 개인정보처리방침 · PyoHanjang Privacy Policy
-URL: https://whdgus1021-png.github.io/opsstack-guide/pyohanjang-privacy.html
+URL: https://opsstacklab.github.io/opsstack-guide/pyohanjang-privacy.html
 Last checked: 2026-12-08
 Summary: 표한장 확장프로그램의 개인정보처리방침. 표 내용은 브라우저 밖으로 나가지 않으며, 서버로 보내는 것은 라이선스 키 하나뿐입니다.
 Headline: 표한장 개인정보처리방침
@@ -906,7 +906,7 @@ Gumroad 라이선스 확인 — https://api.gumroad.com/v2/licenses/verify로 �
 이 확장프로그램은 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.
 
 ### 7. 문의
-개인정보 관련 문의는 github.com/whdgus1021-png/opsstack-guide/issues 또는 결제 영수증에 답장하는 방법으로 보내 주세요.
+개인정보 관련 문의는 github.com/opsstacklab/opsstack-guide/issues 또는 결제 영수증에 답장하는 방법으로 보내 주세요.
 
 ### PyoHanjang Privacy Policy
 PyoHanjang — Web Table to Excel · last updated 2026-12-02 · version 1.0.0
@@ -930,4 +930,4 @@ The licence key and setting stay in this browser until you remove them. Remove f
 The extension is not directed at children and does not knowingly collect their personal information.
 
 ### 7. Contact
-Privacy questions: github.com/whdgus1021-png/opsstack-guide/issues, or reply to your Gumroad receipt.
+Privacy questions: github.com/opsstacklab/opsstack-guide/issues, or reply to your Gumroad receipt.
